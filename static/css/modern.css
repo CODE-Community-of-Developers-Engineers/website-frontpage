@@ -712,6 +712,7 @@ p {
 
 .hero-hackathon-qr {
     display: flex;
+    justify-content: flex-end;
     align-items: center;
     gap: 1rem;
     margin: 1rem 0 0;
@@ -723,6 +724,7 @@ p {
 }
 
 .hero-hackathon-qr figcaption {
+    text-align: right;
     font-size: 0.8rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;

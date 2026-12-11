@@ -55,6 +55,9 @@ test('homepage exposes the next hackathon countdown contract', () => {
   assert.match(homeTemplate, /data-countdown-start="{{ \.starts_at }}"/);
   assert.match(homeTemplate, /data-countdown-end="{{ \.ends_at }}"/);
   assert.match(baseTemplate, /js\/countdown\.js/);
+  assert.match(hackathonData, /luma_event_id:\s*"evt-c6Y7WdB9uQmN88M"/);
+  assert.match(homeTemplate, /data-luma-action="checkout" data-luma-event-id="{{ \.luma_event_id }}"/);
+  assert.match(homeTemplate, /<script id="luma-checkout" src="https:\/\/embed\.lu\.ma\/checkout-button\.js"/);
 });
 
 test('configured team photos either exist or intentionally use placeholders', () => {

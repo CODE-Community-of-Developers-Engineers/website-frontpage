@@ -712,9 +712,9 @@ p {
 
 .hero-hackathon-qr {
     display: flex;
-    justify-content: flex-end;
+    flex-direction: column;
     align-items: center;
-    gap: 1rem;
+    gap: 0.5rem;
     margin: 1rem 0 0;
 }
 
@@ -724,7 +724,7 @@ p {
 }
 
 .hero-hackathon-qr figcaption {
-    text-align: right;
+    text-align: center;
     font-size: 0.8rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;

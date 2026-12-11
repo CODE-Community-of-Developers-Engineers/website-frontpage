@@ -68,6 +68,10 @@
                     <a href="https://luma.com/event/{{ .luma_event_id }}" class="btn btn-hot" target="_blank" rel="noopener noreferrer" data-luma-action="checkout" data-luma-event-id="{{ .luma_event_id }}" data-join-conversion="luma-rsvp">Register on Luma</a>
                     <a href="{{ .register_url }}" class="btn btn-hot" target="_blank" rel="noopener noreferrer">Register on Devpost</a>
                 </div>
+                <figure class="hero-hackathon-qr">
+                    <img src="{{ .luma_qr | relURL }}" alt="QR code for the hackathon's Luma page" width="132" height="132">
+                    <figcaption>Scan to register on Luma</figcaption>
+                </figure>
             </div>
             <!-- Keep id="luma-checkout": the embed finds its own origin by this id to load its modal CSS and icons -->
             <script id="luma-checkout" src="https://embed.lu.ma/checkout-button.js" defer></script>

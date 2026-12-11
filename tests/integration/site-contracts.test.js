@@ -58,6 +58,8 @@ test('homepage exposes the next hackathon countdown contract', () => {
   assert.match(hackathonData, /luma_event_id:\s*"evt-[A-Za-z0-9]+"/);
   assert.match(homeTemplate, /data-luma-action="checkout" data-luma-event-id="{{ \.luma_event_id }}"/);
   assert.match(homeTemplate, /<script id="luma-checkout" src="https:\/\/embed\.lu\.ma\/checkout-button\.js"/);
+  const qrFile = hackathonData.match(/luma_qr:\s*"([^"]+)"/)[1];
+  assert.ok(fs.existsSync(path.join(repoRoot, 'static', qrFile)), `Missing hackathon QR ${qrFile}`);
 });
 
 test('configured team photos either exist or intentionally use placeholders', () => {

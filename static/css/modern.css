@@ -710,6 +710,27 @@ p {
     border-color: #ffc76a;
 }
 
+.hero-hackathon-qr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0 0;
+}
+
+.hero-hackathon-qr img {
+    flex: none;
+    border-radius: 8px;
+}
+
+.hero-hackathon-qr figcaption {
+    text-align: center;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--hot);
+}
+
 @media (prefers-reduced-motion: reduce) {
     .hero-hackathon-kicker::before {
         animation: none;

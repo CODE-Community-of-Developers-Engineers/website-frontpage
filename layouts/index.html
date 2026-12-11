@@ -65,9 +65,8 @@
                 <p class="countdown-status" data-countdown-status hidden></p>
                 <div class="hero-hackathon-actions">
                     <!-- Opens Luma's checkout modal; no luma-checkout--button class, since Luma's CSS would restyle the button -->
-                    <a href="https://luma.com/event/{{ .luma_event_id }}" class="btn btn-hot" target="_blank" rel="noopener noreferrer" data-luma-action="checkout" data-luma-event-id="{{ .luma_event_id }}" data-join-conversion="luma-rsvp">Register for Event</a>
-                    <a href="{{ .register_url }}" class="btn btn-hot" target="_blank" rel="noopener noreferrer">Join hackathon</a>
-                    <a href="{{ .devpost_url }}" class="btn btn-on-dark" target="_blank" rel="noopener noreferrer">View Devpost</a>
+                    <a href="https://luma.com/event/{{ .luma_event_id }}" class="btn btn-hot" target="_blank" rel="noopener noreferrer" data-luma-action="checkout" data-luma-event-id="{{ .luma_event_id }}" data-join-conversion="luma-rsvp">Register on Luma</a>
+                    <a href="{{ .register_url }}" class="btn btn-hot" target="_blank" rel="noopener noreferrer">Register on Devpost</a>
                 </div>
             </div>
             <!-- Keep id="luma-checkout": the embed finds its own origin by this id to load its modal CSS and icons -->

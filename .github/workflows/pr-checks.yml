@@ -53,10 +53,19 @@ jobs:
       - name: Run unit and integration tests
         run: npm test
 
+      # Saved by hugo.yml on main, so checks still build when a post's image host is down or rate-limits
+      - name: Restore remote post images
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/hugo_cache
+          key: hugo-remote-images-${{ github.run_id }}
+          restore-keys: hugo-remote-images-
+
       - name: Build Hugo site
         run: npm run prod:build
         env:
           HUGO_ENVIRONMENT: production
+          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
 
       - name: Run end-to-end smoke tests
         run: npm run test:e2e

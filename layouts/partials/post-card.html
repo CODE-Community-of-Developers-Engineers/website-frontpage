@@ -8,7 +8,7 @@
         {{ else }}
             {{ with .Resources.GetMatch .Params.image }}
     <a href="{{ $.RelPermalink }}" class="post-card-image">
-        {{ $thumb := . }}{{ if gt .Width 800 }}{{ $thumb = .Resize "800x" }}{{ end }}
+        {{ $thumb := . }}{{ if gt .Width 800 }}{{ $thumb = .Filter images.AutoOrient (images.Process "resize 800x") }}{{ end }}
         <img src="{{ $thumb.RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
     </a>
             {{ end }}

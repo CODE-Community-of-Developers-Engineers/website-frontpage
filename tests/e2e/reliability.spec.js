@@ -52,6 +52,15 @@ test('community quick filter includes tagged press posts while typing', async ({
   await expect(page.locator('.search-result-title')).toHaveText('Builders in the news');
 });
 
+test('search lists a matching page above matching posts', async ({ page }) => {
+  const post = { ...searchItem, title: 'Hackathon tips', type: 'blog', description: 'Find a team on Discord', date: '2026-11-13' };
+  const guide = { ...searchItem, title: 'Get started', description: 'Join our Discord', date: '2025-01-01' };
+  await page.route('**/index.json', route => route.fulfill({ json: [post, guide] }));
+  await page.goto('./search/');
+  await page.locator('#search-input').fill('discord');
+  await expect(page.locator('.search-result-title')).toHaveText(['Get started', 'Hackathon tips']);
+});
+
 test('search stops waiting when its index request hangs', async ({ page }) => {
   await page.clock.install();
   await page.route('**/index.json', () => {});

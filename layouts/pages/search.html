@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function() {
         console.log('Filtered results:', results.length);
         
         return results.sort((a, b) => {
-            // Sort by relevance (title matches first, then featured posts, then by date)
+            // Sort by relevance (title matches first, then featured posts, then pages, then by date)
             const aTitle = a.title.toLowerCase().includes(searchQuery);
             const bTitle = b.title.toLowerCase().includes(searchQuery);
             
@@ -124,8 +124,8 @@ document.addEventListener('DOMContentLoaded', function() {
             if (!aTitle && bTitle) return 1;
             if (a.featured && !b.featured) return -1;
             if (!a.featured && b.featured) return 1;
-            if (a.type === 'blog' && b.type === 'page') return -1;
-            if (a.type === 'page' && b.type === 'blog') return 1;
+            if (a.type === 'page' && b.type === 'blog') return -1;
+            if (a.type === 'blog' && b.type === 'page') return 1;
             
             return new Date(b.date) - new Date(a.date);
         });

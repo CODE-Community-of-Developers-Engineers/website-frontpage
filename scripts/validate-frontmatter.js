@@ -24,9 +24,10 @@ const REQUIRED_FIELDS = ['title', 'date'];
 // Hugo publishes raw HTML in posts as-is (goldmark unsafe = true); JSON-LD is data, so it is the only script allowed
 // shortcut: regex screening misses obfuscated raw HTML such as entity-encoded javascript: URLs (Markdown links are neutralised by render-link.html) and also flags code samples, switch to an HTML parser allowlist if untrusted authors can open PRs
 const UNSAFE_HTML = [
-  [/<script\b(?! type="application\/ld\+json">)/i, '<script> other than JSON-LD'],
+  [/<script\b(?! type="application\/ld\+json">)/i, '<script> other than <script type="application/ld+json">'],
   [/<(iframe|object|embed)\b/i, '<iframe>, <object> or <embed>'],
-  [/<[a-z][^>]*[\s"'/]on[a-z]+\s*=/i, 'inline event handler'],
+  // Skips quoted attribute values, so a URL such as "/once=1" passes and a quoted ">" can't hide a handler
+  [/<[a-z](?:[^>=]|=(?:\s*"[^"]*"|\s*'[^']*'|(?!\s*["'])))*(?<=[\s"'/])on[a-z]+\s*=/i, 'inline event handler'],
   // Any attribute value, inline or <angle> link destination, link reference definition, or autolink
   [/(?:=\s*["']?|\]\(\s*<?|^ {0,3}\[[^\]]+\]:\s*<?|<)\s*javascript:/im, 'javascript: URL']
 ];

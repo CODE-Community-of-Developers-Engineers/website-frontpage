@@ -3,7 +3,7 @@ title: "7 Hackathon Judging Rubric Tools, Templates and Scorecards to Use"
 date: 2026-10-31
 author: "C.O.D.E Philadelphia"
 description: "Seven hackathon judging rubric resources, from free criteria builders to full platforms, with notes on who each one suits and how weighted scoring works."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -102,7 +102,7 @@ The [corporate hackathon guide from Ainna](https://ainna.ai/resources/faq/corpor
 
 ## Where C.O.D.E Philadelphia fits
 
-This is our own community, so it isn't ranked with the others. C.O.D.E Philadelphia is a volunteer-run nonprofit with 5,700+ members on Meetup, and we run quarterly hackathons at venues like Pennovation Works alongside weekly coding sessions. It is not a software tool. It is a place to see rubrics used in a live room, to judge or volunteer, and to test your own project against real criteria. Other Philadelphia and AI-focused communities, such as Techadelphia and [Cerebral Valley](https://cerebralvalley.ai), also host events worth attending.
+This is our own community, so it isn't ranked with the others. C.O.D.E Philadelphia is a volunteer-run nonprofit with 6,300+ members on Meetup, and we run quarterly hackathons at venues like Pennovation Works alongside weekly coding sessions. It is not a software tool. It is a place to see rubrics used in a live room, to judge or volunteer, and to test your own project against real criteria. Other Philadelphia and AI-focused communities, such as Techadelphia and [Cerebral Valley](https://cerebralvalley.ai), also host events worth attending.
 
 - Quarterly theme-based hackathons open to all skill levels
 - Volunteer roles at hackathons, including event support

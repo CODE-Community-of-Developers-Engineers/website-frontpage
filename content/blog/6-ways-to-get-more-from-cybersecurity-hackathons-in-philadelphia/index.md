@@ -3,7 +3,7 @@ title: "6 Ways to Get More From Cybersecurity Hackathons in Philadelphia"
 date: 2026-10-27
 author: "C.O.D.E Philadelphia"
 description: "Six practical tips for cybersecurity hackathons: CTF practice, ethical scope rules, team roles, defensive projects, and how sponsors can fund safe security events."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -58,13 +58,13 @@ Here is a small example of a demo-ready tool: a few lines of Python that flag li
 
 ```text
 import re, sys
-pattern = re.compile(r"AKIA[0-9A-Z]{16}")
+pattern = re.compile(r"(AKIA|ASIA)[0-9A-Z]{16}")
 for n, line in enumerate(open(sys.argv[1]), 1):
     if pattern.search(line):
         print(f"Possible key on line {n}")
 ```
 
-The first line loads the regular expression and system modules. The second defines the pattern AWS uses for access key IDs. The loop reads the file named on the command line, and the last line prints the line number of any match. Swap in more patterns and you have a scanner to demo.
+The first line loads the regular expression and system modules. The second defines the pattern AWS uses for access key IDs, which start with AKIA for long-term keys and ASIA for temporary ones. The loop reads the file named on the command line, and the last line prints the line number of any match. Swap in more patterns and you have a scanner to demo.
 
 ## 4. Split team roles by security skill
 

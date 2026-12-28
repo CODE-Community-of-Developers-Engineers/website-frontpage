@@ -3,7 +3,7 @@ title: "Luma or Partiful: Picking the Right RSVP Tool for Tech Meetups"
 date: 2026-11-06
 author: "C.O.D.E Philadelphia"
 description: "Luma and Partiful compared on ticket fees, RSVP flow, discovery and community tools, so organizers, sponsors and builders can choose the right event platform."
-topic: "events"
+topic: "guide"
 tags: ["meetup"]
 image: "cover.webp"
 ---
@@ -85,7 +85,7 @@ Luma wins for structured tech events, and Partiful wins for social ones. Many co
 
 ## Where C.O.D.E Philadelphia fits
 
-C.O.D.E Philadelphia is our own organization, so it is not part of this comparison. We are a volunteer-run nonprofit with 5,700+ members on Meetup and 490+ active builders on Discord, according to our own figures. We host weekly coding sessions and quarterly hackathons, including at Pennovation Works. We suit Philadelphia developers, designers and early-career builders who want to work on real projects alongside others, and sponsors who want to fund hands-on tech learning.
+C.O.D.E Philadelphia is our own organization, so it is not part of this comparison. We are a volunteer-run nonprofit with 6,300+ members on Meetup and 490+ builders on Discord, according to our own figures. We host weekly coding sessions and quarterly hackathons, including at Pennovation Works. We suit Philadelphia developers, designers and early-career builders who want to work on real projects alongside others, and sponsors who want to fund hands-on tech learning.
 
 ## Frequently Asked Questions
 

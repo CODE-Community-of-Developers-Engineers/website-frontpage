@@ -36,6 +36,13 @@ test('root-relative content image paths are normalized through relURL', () => {
   assert.doesNotMatch(listTemplate, /src="{{ \.Params\.image }}"/);
 });
 
+test('templates auto-orient images before resizing, which drops their EXIF rotation', () => {
+  const templates = fs.readdirSync(path.join(repoRoot, 'layouts'), { recursive: true }).filter(name => name.endsWith('.html'));
+  for (const name of templates) {
+    assert.doesNotMatch(read(path.join('layouts', name)), /(?<!images\.AutoOrient \(images)\.(Resize|Fill|Fit|Crop|Process) /, name);
+  }
+});
+
 test('Markdown links keep html/template URL escaping so javascript: links are neutralised', () => {
   const hook = read('layouts/_default/_markup/render-link.html');
 

@@ -3,7 +3,7 @@ title: "What Is a Vibe Coding Hackathon, and Who Gets the Most From One?"
 date: 2026-11-05
 author: "C.O.D.E Philadelphia"
 description: "A vibe coding hackathon pairs builders with AI coding agents to turn ideas into working apps fast. Learn how the format works, who it helps and how to back it."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -12,7 +12,7 @@ Picture a Saturday at a hackathon in 2026. A bootcamp graduate types a plain-Eng
 
 <!--more-->
 
-At C.O.D.E Philadelphia, we run weekly coding sessions and quarterly hackathons for a community of 5,700+ members on Meetup, and AI-assisted building now shows up in nearly every project we see. This explainer breaks down what makes the vibe coding format distinct: the skills it rewards, how teams form, what judges should look for and why sponsors and donors are paying attention.
+At C.O.D.E Philadelphia, we run weekly coding sessions and quarterly hackathons for a community of 6,300+ members on Meetup, and AI-assisted building now shows up in nearly every project we see. This explainer breaks down what makes the vibe coding format distinct: the skills it rewards, how teams form, what judges should look for and why sponsors and donors are paying attention.
 
 > A vibe coding hackathon is a time-boxed building event where participants describe what they want in natural language and AI coding agents generate most of the code. The [RSNA 2026 Vibe Coding Hackathon](https://www.rsna.org/artificial-intelligence/at-the-meeting/vibe-coding-hackathon) describes vibe coding as "a new approach to software development that uses AI coding agents to help transform ideas into applications." The format matters to experienced developers, early-career builders, non-coders with domain knowledge, and the sponsors who fund inclusive tech events.
 
@@ -56,7 +56,7 @@ Still, mixed teams tend to produce stronger projects. A balanced team at a vibe 
 
 One person can hold more than one role. What matters is that someone on the team checks the agent's work critically. Teams made up only of enthusiastic prompters sometimes end up with demos that look polished but break on the first unexpected click.
 
-Organizers can help by running team-matching at kickoff. At our events, we encourage solo arrivals to pitch a problem in a sentence or two and find teammates whose skills fill the gaps. On our Discord, 490+ active builders trade ideas before events, so many people arrive with a rough team already in place.
+Organizers can help by running team-matching at kickoff. At our events, we encourage solo arrivals to pitch a problem in a sentence or two and find teammates whose skills fill the gaps. On our Discord, 490+ builders trade ideas before events, so many people arrive with a rough team already in place.
 
 Hackathons are already a common experience for developers. Vibe coding events extend that experience to people who never considered themselves developers at all.
 

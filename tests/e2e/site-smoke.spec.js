@@ -1,3 +1,5 @@
+const fs = require('node:fs');
+const path = require('node:path');
 const { test, expect } = require('@playwright/test');
 
 test('homepage exposes critical calls to action and assets', async ({ page }) => {
@@ -81,7 +83,12 @@ test('blog page uses image paths compatible with the configured base path', asyn
 });
 
 test('blog post images are served by the site, not their original host', async ({ page }) => {
-  await page.goto('./blog/what-is-hack-for-humanity-and-how-do-social-good-hackathons-work/');
+  // Any post with a remote image will do, so editing one post can't fail every PR
+  const blog = path.join(__dirname, '../../content/blog');
+  const slug = fs.readdirSync(blog, { withFileTypes: true }).filter(entry => entry.isDirectory()).map(entry => entry.name)
+    .find(name => /!\[[^\]]*\]\(https?:/.test(fs.readFileSync(path.join(blog, name, 'index.md'), 'utf8')));
+  test.skip(!slug, 'No post has a remote image');
+  await page.goto(`./blog/${slug}/`);
 
   const images = page.locator('.blog-content-body img');
   const sources = await images.evaluateAll(elements => elements.map(element => element.src));

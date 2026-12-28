@@ -76,6 +76,7 @@ Primary content categories for broad organization:
 - `community` - Community updates, member spotlights, general announcements
 - `events` - Event recaps, upcoming events, meetup information
 - `tutorial` - Technical tutorials and how-to guides
+- `guide` - Evergreen guides to hackathons, AI events, and community tools
 - `news` - Industry news, tech trends, announcements
 - `projects` - Project showcases, open source contributions
 - `career` - Career advice, job opportunities, professional development

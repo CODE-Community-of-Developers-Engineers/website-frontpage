@@ -3,7 +3,7 @@ title: "8 Ways to Get Real Value From Online Hackathons as a Builder or Sponsor"
 date: 2026-10-27
 author: "C.O.D.E Philadelphia"
 description: "Eight practical tips for online hackathons: picking free and beginner-friendly events, staying on track remotely, and how sponsors can fund real outcomes."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -89,7 +89,7 @@ Use each check-in to answer three plain questions: what is done, what is blocked
 
 **Online hackathons work best with a local community behind them.** The weakest part of remote events is the human part: meeting collaborators, getting unstuck quickly and staying motivated. A local group fills that gap. Some builders join an online hackathon and then work on it together in person, which combines a global field with real people sitting next to them.
 
-This is the reason C.O.D.E Philadelphia calls itself a working community. Our 5,700+ Meetup members can code side by side every week, and many bring remote hackathon projects to those sessions to get feedback or recruit help. Our quarterly in-person hackathons, including the AI Agent Hackathon, give people a place to practice skills they then use online. For Philadelphia developers, joining a local group turns a lonely weekend of screens into a shared project.
+This is the reason C.O.D.E Philadelphia calls itself a working community. Our 6,300+ Meetup members can code side by side every week, and many bring remote hackathon projects to those sessions to get feedback or recruit help. Our quarterly in-person hackathons, including the AI Agent Hackathon, give people a place to practice skills they then use online. For Philadelphia developers, joining a local group turns a lonely weekend of screens into a shared project.
 
 ## 8. Sponsors: fund support, not just prizes
 

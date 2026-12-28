@@ -3,7 +3,7 @@ title: "Choosing AI Networking Events That Build Skills and Real Connections"
 date: 2026-11-04
 author: "C.O.D.E Philadelphia"
 description: "Compare AI networking events from Cerebral Valley, MLH, Devpost and Techadelphia to see which format suits builders, early-career developers and sponsors."
-topic: "events"
+topic: "guide"
 tags: ["ai", "networking"]
 image: "cover.webp"
 ---
@@ -90,7 +90,7 @@ No single option wins for everyone. The right choice depends on where you live, 
 
 ## Where C.O.D.E Philadelphia fits
 
-C.O.D.E Philadelphia is our own organization, so we have kept it out of the comparison above. We are a volunteer-run nonprofit founded in 2024, and our own figures show 5,700+ members on Meetup and 490+ active builders on Discord. We run weekly coding sessions where people code side by side, plus quarterly hackathons at venues like Pennovation Works, including our AI Agent Hackathon. We describe ourselves as a working community, not a networking happy hour.
+C.O.D.E Philadelphia is our own organization, so we have kept it out of the comparison above. We are a volunteer-run nonprofit founded in 2024, and our own figures show 6,300+ members on Meetup and 490+ builders on Discord. We run weekly coding sessions where people code side by side, plus quarterly hackathons at venues like Pennovation Works, including our AI Agent Hackathon. We describe ourselves as a working community, not a networking happy hour.
 
 We suit Philadelphia developers, designers and builders of any skill level who want to see the same people every week and turn AI side projects into real work. Our founder, Tony Siu, is an agentic AI engineer whose research appeared at CAIP 2025. For sponsors and donors, support goes into free, hands-on programming for local builders.
 

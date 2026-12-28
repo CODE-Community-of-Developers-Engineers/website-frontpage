@@ -14,7 +14,7 @@
     {{ $twitterCard := "summary" }}
     {{ with .Params.image }}{{ with $.Resources.GetMatch . }}
     {{/* A post shares its own cover. Gofylo covers carry the title along the bottom, so crop to 1.91:1 from there. */}}
-    {{ $cover := .Fill "1200x630 Bottom jpg" }}
+    {{ $cover := .Filter images.AutoOrient (images.Process "fill 1200x630 Bottom jpg") }}
     {{ $previewImage = $cover.Permalink }}
     {{ $previewImageAlt = $.Title }}
     {{ $previewWidth = $cover.Width }}

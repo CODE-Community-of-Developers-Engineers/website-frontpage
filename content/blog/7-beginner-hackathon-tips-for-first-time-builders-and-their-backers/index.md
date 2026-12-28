@@ -3,7 +3,7 @@ title: "7 Beginner Hackathon Tips for First-Time Builders and Their Backers"
 date: 2026-10-27
 author: "C.O.D.E Philadelphia"
 description: "Seven practical tips for beginner hackathons: picking a first event, scoping a project, using AI tools, finding a team, and how sponsors can support newcomers."
-topic: "events"
+topic: "guide"
 tags: ["hackathon", "beginners"]
 image: "cover.webp"
 ---
@@ -36,7 +36,7 @@ Beginner-friendly design works when it is deliberate. In one community youth hac
 
 **The skill most first-timers lack is coding in public, not coding.** A hackathon asks you to type, get stuck and ask for help while people you just met watch. That is uncomfortable the first time and ordinary by the third. A weekly session where members code side by side is a cheap place to get the first two out of the way.
 
-This is why C.O.D.E Philadelphia runs weekly coding sessions alongside its quarterly hackathons. Members who have sat next to each other on a Tuesday night tend to team up easily on a hackathon Saturday. Our Discord, with 490+ builders, is where many of those pairings start before an event is even announced.
+This is why C.O.D.E Philadelphia runs weekly coding sessions alongside its quarterly hackathons. Members who have sat next to each other at a session tend to team up easily on a hackathon Saturday. Our Discord, with 490+ builders, is where many of those pairings start before an event is even announced.
 
 - Attend one or two sessions with a small personal project, even a tutorial you are finishing.
 - Practice setting up a fresh repository and deploying something trivial, so setup does not eat your hackathon morning.
@@ -99,7 +99,7 @@ For a bootcamp graduate, the week after the hackathon is where the project turns
 
 **The money that helps beginners most pays for mentors, food and follow-up, not bigger prizes.** A first-timer is more likely to finish because a mentor was free at the right moment than because the top prize grew. Covering meals keeps attendance free for students and career changers who cannot spend a weekend on takeout.
 
-For CSR program managers, this kind of support is easy to report on: number of first-time participants, projects demoed and members who returned for weekly sessions. C.O.D.E Philadelphia is volunteer-run, and sponsorships and donations fund its programming for a community of 5,700+ members on Meetup. Volunteering a few hours as a hackathon mentor is another form of support, and it puts your engineers next to Philadelphia talent.
+For CSR program managers, this kind of support is easy to report on: number of first-time participants, projects demoed and members who returned for weekly sessions. C.O.D.E Philadelphia is volunteer-run, and sponsorships and donations fund its programming for a community of 6,300+ members on Meetup. Volunteering a few hours as a hackathon mentor is another form of support, and it puts your engineers next to Philadelphia talent.
 
 ## FAQ
 

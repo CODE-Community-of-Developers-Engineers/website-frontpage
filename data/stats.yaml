@@ -2,8 +2,8 @@
 # COMMUNITY STATS (homepage stats band)
 # =============================================================================
 # Edit these by hand when the numbers change. Round down so they stay true.
-# Last checked 2026-12-28: Meetup 6,581 members. LinkedIn, Discord and Luma
-# were supplied that day, already rounded.
+# Last checked 2026-12-28: Meetup 6,581 members, Discord 581 members.
+# LinkedIn and Luma were supplied by the organizers that day, already rounded.
 # Instagram 1,227 followers (645 + 582 across two accounts), last checked
 # 2026-11-25.
 # Adding or removing a stat? Match .stats-grid's column count in
@@ -17,7 +17,7 @@ stats:
     label: "followers on LinkedIn"
   - value: "1,200+"
     label: "followers on Instagram"
-  - value: "600+"
+  - value: "580+"
     label: "builders on Discord"
   - value: "500+"
     label: "members on Luma"

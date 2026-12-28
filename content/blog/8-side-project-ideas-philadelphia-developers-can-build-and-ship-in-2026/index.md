@@ -3,7 +3,8 @@ title: "8 Side Project Ideas Philadelphia Developers Can Build and Ship in 2026"
 date: 2026-11-07
 author: "C.O.D.E Philadelphia"
 description: "Eight side project ideas for developers, from civic data tools to AI agents, with scoping tips, cost advice and how sponsors can back the builders behind them."
-topic: "events"
+topic: "guide"
+tags: ["hackathon"]
 image: "cover.webp"
 ---
 
@@ -11,7 +12,7 @@ A side project is software you build outside of work or class, on your own sched
 
 <!--more-->
 
-I wrote this round-up for the people who show up at our weekly coding sessions at C.O.D.E Philadelphia and ask the same question: what should I build next? It is for Philadelphia-area engineers who want something more interesting than tutorials, bootcamp graduates who need a portfolio piece that holds up in an interview, and hackathon regulars looking for an idea worth continuing after the weekend. It is also for the sponsors and donors who fund our programming and want to know what that support turns into on a Tuesday night.
+I wrote this round-up for the people who show up at our weekly coding sessions at C.O.D.E Philadelphia and ask the same question: what should I build next? It is for Philadelphia-area engineers who want something more interesting than tutorials, bootcamp graduates who need a portfolio piece that holds up in an interview, and hackathon regulars looking for an idea worth continuing after the weekend. It is also for the sponsors and donors who fund our programming and want to know what that support turns into between hackathons.
 
 Each idea below includes why it works and the concrete steps to start it. We skip the basics of setting up a repository. The focus is on picking an idea that survives past week two.
 

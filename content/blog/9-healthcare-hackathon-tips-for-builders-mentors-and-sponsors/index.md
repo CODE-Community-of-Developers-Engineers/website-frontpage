@@ -3,7 +3,7 @@ title: "9 Healthcare Hackathon Tips for Builders, Mentors and Sponsors"
 date: 2026-10-28
 author: "C.O.D.E Philadelphia"
 description: "Nine practical tips for healthcare hackathons: project ideas, AI rules, privacy-safe data, clinical mentors, and how sponsors can fund work that lasts past demo day."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -36,7 +36,7 @@ Healthcare is full of tasks that are slow because of paperwork, handoffs and pho
 
 **Good ideas cluster in a few repeatable categories.** If your team arrives without a problem, choose a category and narrow it with your clinician conversation. The ideas below are scoped for a weekend and avoid the need for real patient records.
 
-Many of these overlap with social-impact work. If you are unsure how a health project fits into the wider tradition of purpose-driven events, [What Is Hack](https://codephilly.com/blog/what-is-hack-for-humanity-and-how-do-social-good-hackathons-work) for Humanity covers how social good hackathons are judged and run.
+Many of these overlap with social-impact work. If you are unsure how a health project fits into the wider tradition of purpose-driven events, [What Is Hack for Humanity](https://codephilly.com/blog/what-is-hack-for-humanity-and-how-do-social-good-hackathons-work) covers how social good hackathons are judged and run.
 
 ### Patient-facing ideas
 
@@ -74,7 +74,7 @@ For students and early-career developers building AI in healthcare projects, the
 
 ## 4. Use AI openly and inside the event rules
 
-**Most events in 2026 allow AI assistants, and nearly all of them want you to say how you used them.** Coding assistants and large language models are standard tools for hackathon teams. Health-themed events have also moved toward AI as a theme: the Harvard HSIL Hackathon 2026 is framed around building high-value health systems by leveraging AI. Rules still differ by organizer, so read them before you build.
+**Many events allow AI assistants, and some ask you to say how you used them.** Coding assistants and large language models are standard tools for hackathon teams. Health-themed events have also moved toward AI as a theme: the Harvard HSIL Hackathon 2026 is framed around building high-value health systems by leveraging AI. Rules still differ by organizer, so read them before you build.
 
 In healthcare, the disclosure question matters more than usual. A judge needs to know whether a summary was written by your code, by a model, or by a model your code checked. Write a short note in your repository and your pitch that lists the models and tools you used, which parts were generated, and how you verified outputs. Never send real patient information into a third-party AI service, even in testing.
 

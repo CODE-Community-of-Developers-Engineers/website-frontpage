@@ -3,7 +3,7 @@ title: "What Is Hack for Humanity, and How Do Social Good Hackathons Work?"
 date: 2026-10-26
 author: "C.O.D.E Philadelphia"
 description: "A plain explainer of Hack for Humanity events: who runs them, how civic and humanitarian hackathons are judged, and how Philadelphia builders and sponsors take part."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -57,7 +57,7 @@ In our quarterly hackathons, we see teams on social themes spend far more of the
 
 Judges at Hack for Humanity events usually score problem understanding and potential impact alongside technical work. Exact criteria change by host, but the weighting leans toward whether the team understood the people affected.
 
-**Problem fit.** Judges ask whether the team can describe who has the problem, how that person deals with it now and why the current approach falls short. A team that cites the event's framing research, such as the firearm death figure in Brown's 2025 brief, shows it took the theme seriously.
+**Problem fit.** Judges ask whether the team can describe who has the problem, how that person deals with it now and why the current approach falls short. A team that cites research on the event's theme, such as the Amnesty International figure above, shows it took the theme seriously.
 
 **Feasibility.** A working demo of one narrow feature beats slides about ten features. Judges want to see that the core idea runs.
 
@@ -85,7 +85,7 @@ Recurring donors play a quieter role. Monthly gifts keep weekly sessions running
 
 ## Taking the format home to Philadelphia
 
-Philadelphia developers do not need to travel to take part in a Hack for Humanity style event. The format depends on a problem, a room and people willing to build. We have all three in our community: 5,700+ members on Meetup, 490+ active builders on Discord and weekly coding sessions where social good projects can start small and keep going.
+Philadelphia developers do not need to travel to take part in a Hack for Humanity style event. The format depends on a problem, a room and people willing to build. We have all three in our community: 6,300+ members on Meetup, 490+ builders on Discord and weekly coding sessions where social good projects can start small and keep going.
 
 - Early-career developers and bootcamp graduates get a real problem and a real user to build for, which is hard to find in tutorial projects.
 - Experienced engineers get to mentor and to work on something outside their day job.

@@ -3,7 +3,7 @@ title: "6 Virtual Hackathon Platforms and Communities Worth Joining in 2026"
 date: 2026-11-12
 author: "C.O.D.E Philadelphia"
 description: "Six virtual hackathon resources for builders, sponsors and donors: Devpost, MLH, Cerebral Valley, Techadelphia, NASA Space Apps and C.O.D.E Philadelphia."
-topic: "events"
+topic: "guide"
 tags: ["hackathon", "community"]
 image: "cover.webp"
 ---
@@ -49,7 +49,7 @@ The scale of these online events can be large. [When Bolt ran its 2025 online ha
 
 Major League Hacking is the official student hackathon league. It partners with member events, publishes a season calendar and runs its own online programs, including global hack weeks built around a theme such as AI or open source. MLH also sets a code of conduct that member events follow, which matters to parents, schools and sponsors checking whether an event is safe and well run.
 
-The reach is wide. [Major League Hacking reported 250,000 participants globally in 2024](https://wal.sh/research/online-hackathons/). By 2026 the calendar still mixes in-person and online events, so builders can practice online before traveling to a campus event.
+The calendar mixes in-person and online events, so builders can practice online before traveling to a campus event.
 
 - Season calendar of member hackathons, with online events marked
 - Global hack weeks you can join from anywhere
@@ -90,7 +90,7 @@ The [NASA International Space Apps Challenge](https://en.wikipedia.org/wiki/NASA
 
 ## C.O.D.E Philadelphia: weekly sessions and quarterly hackathons
 
-C.O.D.E Philadelphia publishes this article. C.O.D.E (Community of Developers & Engineers) is a volunteer-run nonprofit founded in 2024. According to the organization's own figures, it has 5,700+ members on Meetup, 2,200+ followers on LinkedIn and 490+ active builders on Discord. Its core programs are in-person: weekly coding sessions and quarterly hackathons at venues like Pennovation Works, including the AI Agent Hackathon.
+C.O.D.E Philadelphia publishes this article. C.O.D.E (Community of Developers & Engineers) is a volunteer-run nonprofit founded in 2024. According to the organization's own figures, it has 6,300+ members on Meetup, 2,400+ followers on LinkedIn and 490+ builders on Discord. Its core programs are in-person: weekly coding sessions and quarterly hackathons at venues like Pennovation Works, including the AI Agent Hackathon.
 
 For virtual hackathon participants, the Discord community is the online piece. Members use it to find teammates, share progress and ask questions between events. Practicing weekly in person can also make a later online event easier, because you arrive with a team and a working setup.
 

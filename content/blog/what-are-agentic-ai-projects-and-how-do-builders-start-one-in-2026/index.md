@@ -3,7 +3,7 @@ title: "What Are Agentic AI Projects, and How Do Builders Start One in 2026?"
 date: 2026-11-09
 author: "C.O.D.E Philadelphia"
 description: "A plain-language explainer on agentic AI projects: how agents work, the tools behind them, open-source options, beginner project ideas and how to build safely."
-topic: "events"
+topic: "guide"
 tags: ["ai"]
 image: "cover.webp"
 ---
@@ -249,7 +249,7 @@ That last habit matters beyond the weekend. A hackathon agent with readable sour
 
 For sponsors and donors, agent building is a practical way to fund skills that employers and nonprofits need in 2026. The gap described above, strong demand alongside frequent project failure, is a gap in hands-on experience. Workshops and lectures help, but people learn to ship reliable agents by building them with others nearby who can help debug a broken tool call at nine at night.
 
-That is how C.O.D.E Philadelphia is organized. According to our organization's own figures, the community has grown since its founding in 2024 to more than 5,700 members on Meetup and more than 490 active builders on Discord. Weekly coding sessions give members a regular place to work side by side, and quarterly hackathons at venues such as Pennovation Works give them deadlines and teammates. We describe ourselves as a working community, not a networking happy hour, and agent projects fit that model well because they reward iteration and shared debugging.
+That is how C.O.D.E Philadelphia is organized. According to our organization's own figures, the community has grown since its founding in 2024 to more than 6,300 members on Meetup and more than 490 builders on Discord. Weekly coding sessions give members a regular place to work side by side, and quarterly hackathons at venues such as Pennovation Works give them deadlines and teammates. We describe ourselves as a working community, not a networking happy hour, and agent projects fit that model well because they reward iteration and shared debugging.
 
 **For corporate sponsors and CSR managers.** Sponsorship funds venues, food and prizes for events where early-career developers, bootcamp graduates and experienced engineers build agents together. Sponsors can offer API credits, mentors who review tool design and security, or problem statements drawn from real needs. The result is a stronger local talent pool with practical agent experience.
 

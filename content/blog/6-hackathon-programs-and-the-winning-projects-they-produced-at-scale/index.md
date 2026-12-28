@@ -3,7 +3,7 @@ title: "6 Hackathon Programs and the Winning Projects They Produced at Scale"
 date: 2026-11-01
 author: "C.O.D.E Philadelphia"
 description: "Six real hackathon programs from P&G, Hedera, AWS, Consensys, Databricks and UBS, with the participant and project results each one produced and lessons to reuse."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---

@@ -3,7 +3,7 @@ title: "7 Kinds of Hackathons Worth Your Weekend, Sponsorship or Donation"
 date: 2026-10-29
 author: "C.O.D.E Philadelphia"
 description: "A round-up of the hackathon formats worth joining or funding in 2026, from giant student events to small Philadelphia hackathons, with real numbers behind each."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -12,7 +12,7 @@ The best [hackathons](https://codephilly.com/blog/8-ways-to-get-real-value-from-
 
 <!--more-->
 
-I run C.O.D.E Philadelphia, a volunteer-run nonprofit with 5,700+ members on Meetup and 490+ active builders on Discord (per our own community figures). We host quarterly hackathons at venues like Pennovation Works, themed events like our AI Agent Hackathon, and weekly coding sessions in between. This round-up is what we have learned about which hackathon formats pay off, and for whom.
+I run C.O.D.E Philadelphia, a volunteer-run nonprofit with 6,300+ members on Meetup and 490+ builders on Discord (per our own community figures). We host quarterly hackathons at venues like Pennovation Works, themed events like our AI Agent Hackathon, and weekly coding sessions in between. This round-up is what we have learned about which hackathon formats pay off, and for whom.
 
 It is written for several readers at once. Developers, bootcamp graduates and students want to know where their weekend is best spent. Corporate sponsors and CSR program managers want to know which formats turn a check into measurable community impact. Recurring donors want to know what their gift actually funds. Each tip below says who it helps most.
 

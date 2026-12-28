@@ -3,7 +3,7 @@ title: "What Are AI Events, and Which Ones Are Worth Your Time in 2026?"
 date: 2026-11-03
 author: "C.O.D.E Philadelphia"
 description: "A plain guide to AI events in 2026: conferences, hackathons, meetups, networking events and coding sessions, plus how builders, sponsors and donors can choose."
-topic: "events"
+topic: "guide"
 tags: ["ai"]
 image: "cover.webp"
 ---
@@ -12,7 +12,7 @@ What are AI events? They are gatherings where people come together to learn abou
 
 <!--more-->
 
-We run C.O.D.E Philadelphia (Community of Developers & Engineers), a volunteer-run nonprofit founded in 2024 that has grown to 5,700+ members on Meetup, 2,200+ followers on LinkedIn and 490+ active builders on Discord, according to our own community records. We host weekly coding sessions, quarterly hackathons at venues like Pennovation Works and themed events like our AI Agent Hackathon. That work puts us inside the AI events world every week, and it shows us how confusing the category can be for someone trying to pick where to spend a Saturday, a sponsorship budget or a donation.
+We run C.O.D.E Philadelphia (Community of Developers & Engineers), a volunteer-run nonprofit founded in 2024 that has grown to 6,300+ members on Meetup, 2,400+ followers on LinkedIn and 490+ builders on Discord, according to our own community records. We host weekly coding sessions, quarterly hackathons at venues like Pennovation Works and themed events like our AI Agent Hackathon. That work puts us inside the AI events world every week, and it shows us how confusing the category can be for someone trying to pick where to spend a Saturday, a sponsorship budget or a donation.
 
 This guide explains the whole landscape in plain terms: what each kind of AI event is, how the big conferences differ from local meetups, what AI networking events actually involve, how hackathons work, and how sponsors and donors can judge whether an event creates real outcomes. We write it for developers at every stage, for bootcamp graduates looking for a first foothold, and for the companies and supporters who fund this work.
 

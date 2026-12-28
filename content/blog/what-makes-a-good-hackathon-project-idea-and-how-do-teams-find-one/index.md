@@ -3,7 +3,7 @@ title: "What Makes a Good Hackathon Project Idea, and How Do Teams Find One?"
 date: 2026-11-08
 author: "C.O.D.E Philadelphia"
 description: "Why hackathon teams stall on ideas, what separates a strong project from a weak one, and dozens of project ideas by theme and skill level for 2026 builders."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---

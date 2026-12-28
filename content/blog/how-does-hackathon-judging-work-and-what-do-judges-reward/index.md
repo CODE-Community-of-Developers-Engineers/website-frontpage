@@ -3,7 +3,7 @@ title: "How Does Hackathon Judging Work, and What Do Judges Reward?"
 date: 2026-10-30
 author: "C.O.D.E Philadelphia"
 description: "A plain-language explainer on hackathon judging: criteria, rubrics, scorecards, how winners are picked, and how sponsors, builders and volunteers fit in."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -211,7 +211,7 @@ Judging opportunities cluster around specialties. An engineer working on AI agen
 
 Judging also teaches the judge. Spending an afternoon watching dozens of teams solve problems under pressure sharpens your own sense of what makes a project clear, useful and well built. Many of our regulars say it changed how they plan their own side projects.
 
-> Whether you want to build, judge, volunteer or sponsor, C.O.D.E Philadelphia hosts quarterly hackathons and weekly coding sessions where Philadelphia builders of every level get real feedback on real projects. Join our community of 5,700+ members on Meetup, volunteer at our next hackathon, or support the events as a sponsor or donor so more first-time builders get their moment in front of the judges.
+> Whether you want to build, judge, volunteer or sponsor, C.O.D.E Philadelphia hosts quarterly hackathons and weekly coding sessions where Philadelphia builders of every level get real feedback on real projects. Join our community of 6,300+ members on Meetup, volunteer at our next hackathon, or support the events as a sponsor or donor so more first-time builders get their moment in front of the judges.
 
 <p class="powered-by">Powered by <a href="https://gofylo.io?utm_source=code-philly-community.pages.dev&amp;utm_medium=referral&amp;utm_campaign=powered_by" rel="sponsored">gofylo.io</a></p>
 

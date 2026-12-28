@@ -3,7 +3,7 @@ title: "How Hackathon Platforms Work, From Sign-Up to Demo Day and Beyond"
 date: 2026-11-10
 author: "C.O.D.E Philadelphia"
 description: "A plain explainer of hackathon platforms: event pages, RSVPs, team building, submissions, judging and community tools, for builders, sponsors and donors."
-topic: "events"
+topic: "guide"
 tags: ["hackathon"]
 image: "cover.webp"
 ---
@@ -58,7 +58,7 @@ Event and RSVP tools focus on discovery and registration. They make an attractiv
 
 ### Community and chat tools
 
-Discord, Slack and similar chat servers handle the building-support stage and the long tail after the event. Channels for announcements, team finding, mentor help and per-team rooms turn a chaotic weekend into something organized. These tools also keep people talking between events, which no submission gallery can do on its own. Our Discord server has 490+ active builders, and it is where most of the actual collaboration between our events happens.
+Discord, Slack and similar chat servers handle the building-support stage and the long tail after the event. Channels for announcements, team finding, mentor help and per-team rooms turn a chaotic weekend into something organized. These tools also keep people talking between events, which no submission gallery can do on its own. Our Discord server has 490+ builders, and it is where most of the actual collaboration between our events happens.
 
 ### Enterprise and corporate innovation platforms
 
@@ -159,7 +159,7 @@ Public hackathon lists are calendars that collect upcoming events in one place. 
 - Check whether a listed event is online, in person or hybrid before registering.
 - Read the eligibility rules, because some public listings are limited to students or specific regions.
 
-For Philadelphia-area developers, a local calendar is often the best hackathon list there is. Our events go out through our Meetup group, where we have 5,700+ members, and through our Discord server.
+For Philadelphia-area developers, a local calendar is often the best hackathon list there is. Our events go out through our Meetup group, where we have 6,300+ members, and through our Discord server.
 
 ## What sponsors, CSR managers and donors should look for
 
